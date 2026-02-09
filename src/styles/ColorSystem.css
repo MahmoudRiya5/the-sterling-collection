@@ -1,0 +1,517 @@
+:root {
+    /* monochromatic hsl values */
+    /* hue values */
+    --hue-neutral: 0;
+    --hue-red: 10;
+    --hue-orange: 30;
+    --hue-gold: 50;
+    --hue-yellow: 60;
+    --hue-olive: 80;
+    --hue-green: 130;
+    --hue-teal: 180;
+    --hue-cyan: 190;
+    --hue-blue: 220;
+    --hue-purple: 280;
+    --hue-magnet: 320;
+    --hue-rose: 350;
+
+    /* hue saturation */
+    --saturation-neutral: 0%;
+    --saturation-red: 70%;
+    --saturation-orange: 70%;
+    --saturation-gold: 70%;
+    --saturation-yellow: 70%;
+    --saturation-olive: 70%;
+    --saturation-green: 70%;
+    --saturation-teal: 70%;
+    --saturation-cyan: 70%;
+    --saturation-blue: 70%;
+    --saturation-purple: 70%;
+    --saturation-magnet: 70%;
+    --saturation-rose: 70%;
+
+    /* lightness saturation */
+    --lightness-50l: 98%;
+    --lightness-40l: 95%;
+    --lightness-30l: 85%;
+    --lightness-20l: 75%;
+    --lightness-10l: 65%;
+    --lightness-00l: 50%;
+    --lightness-00d: 50%;
+    --lightness-10d: 35%;
+    --lightness-20d: 25%;
+    --lightness-30d: 15%;
+    --lightness-40d: 5%;
+    --lightness-50d: 2%;
+
+
+    /* root colors --> neutral */
+    --neutral-50l: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-50l));
+    --neutral-40l: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-40l));
+    --neutral-30l: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-30l));
+    --neutral-20l: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-20l));
+    --neutral-10l: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-10l));
+    --neutral-00l: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-00l));
+    --neutral-00d: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-00d));
+    --neutral-10d: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-10d));
+    --neutral-20d: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-20d));
+    --neutral-30d: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-30d));
+    --neutral-40d: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-40d));
+    --neutral-50d: hsl(var(--hue-neutral), var(--saturation-neutral), var(--lightness-50d));
+
+    /* root colors --> red */
+    --red-50l: hsl(var(--hue-red), var(--saturation-red), var(--lightness-50l));
+    --red-40l: hsl(var(--hue-red), var(--saturation-red), var(--lightness-40l));
+    --red-30l: hsl(var(--hue-red), var(--saturation-red), var(--lightness-30l));
+    --red-20l: hsl(var(--hue-red), var(--saturation-red), var(--lightness-20l));
+    --red-10l: hsl(var(--hue-red), var(--saturation-red), var(--lightness-10l));
+    --red-00l: hsl(var(--hue-red), var(--saturation-red), var(--lightness-00l));
+    --red-00d: hsl(var(--hue-red), var(--saturation-red), var(--lightness-00d));
+    --red-10d: hsl(var(--hue-red), var(--saturation-red), var(--lightness-10d));
+    --red-20d: hsl(var(--hue-red), var(--saturation-red), var(--lightness-20d));
+    --red-30d: hsl(var(--hue-red), var(--saturation-red), var(--lightness-30d));
+    --red-40d: hsl(var(--hue-red), var(--saturation-red), var(--lightness-40d));
+    --red-50d: hsl(var(--hue-red), var(--saturation-red), var(--lightness-50d));
+
+    /* root colors --> orange */
+    --orange-50l: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-50l));
+    --orange-40l: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-40l));
+    --orange-30l: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-30l));
+    --orange-20l: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-20l));
+    --orange-10l: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-10l));
+    --orange-00l: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-00l));
+    --orange-00d: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-00d));
+    --orange-10d: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-10d));
+    --orange-20d: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-20d));
+    --orange-30d: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-30d));
+    --orange-40d: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-40d));
+    --orange-50d: hsl(var(--hue-orange), var(--saturation-orange), var(--lightness-50d));
+
+    /* root colors --> gold */
+    --gold-50l: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-50l));
+    --gold-40l: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-40l));
+    --gold-30l: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-30l));
+    --gold-20l: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-20l));
+    --gold-10l: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-10l));
+    --gold-00l: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-00l));
+    --gold-00d: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-00d));
+    --gold-10d: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-10d));
+    --gold-20d: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-20d));
+    --gold-30d: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-30d));
+    --gold-40d: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-40d));
+    --gold-50d: hsl(var(--hue-gold), var(--saturation-gold), var(--lightness-50d));
+
+    /* root colors --> yellow */
+    --yellow-50l: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-50l));
+    --yellow-40l: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-40l));
+    --yellow-30l: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-30l));
+    --yellow-20l: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-20l));
+    --yellow-10l: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-10l));
+    --yellow-00l: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-00l));
+    --yellow-00d: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-00d));
+    --yellow-10d: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-10d));
+    --yellow-20d: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-20d));
+    --yellow-30d: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-30d));
+    --yellow-40d: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-40d));
+    --yellow-50d: hsl(var(--hue-yellow), var(--saturation-yellow), var(--lightness-50d));
+
+    /* root colors --> olive */
+    --olive-50l: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-50l));
+    --olive-40l: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-40l));
+    --olive-30l: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-30l));
+    --olive-20l: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-20l));
+    --olive-10l: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-10l));
+    --olive-00l: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-00l));
+    --olive-00d: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-00d));
+    --olive-10d: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-10d));
+    --olive-20d: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-20d));
+    --olive-30d: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-30d));
+    --olive-40d: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-40d));
+    --olive-50d: hsl(var(--hue-olive), var(--saturation-olive), var(--lightness-50d));
+
+    /* root colors --> green */
+    --green-50l: hsl(var(--hue-green), var(--saturation-green), var(--lightness-50l));
+    --green-40l: hsl(var(--hue-green), var(--saturation-green), var(--lightness-40l));
+    --green-30l: hsl(var(--hue-green), var(--saturation-green), var(--lightness-30l));
+    --green-20l: hsl(var(--hue-green), var(--saturation-green), var(--lightness-20l));
+    --green-10l: hsl(var(--hue-green), var(--saturation-green), var(--lightness-10l));
+    --green-00l: hsl(var(--hue-green), var(--saturation-green), var(--lightness-00l));
+    --green-00d: hsl(var(--hue-green), var(--saturation-green), var(--lightness-00d));
+    --green-10d: hsl(var(--hue-green), var(--saturation-green), var(--lightness-10d));
+    --green-20d: hsl(var(--hue-green), var(--saturation-green), var(--lightness-20d));
+    --green-30d: hsl(var(--hue-green), var(--saturation-green), var(--lightness-30d));
+    --green-40d: hsl(var(--hue-green), var(--saturation-green), var(--lightness-40d));
+    --green-50d: hsl(var(--hue-green), var(--saturation-green), var(--lightness-50d));
+
+    /* root colors --> teal */
+    --teal-50l: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-50l));
+    --teal-40l: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-40l));
+    --teal-30l: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-30l));
+    --teal-20l: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-20l));
+    --teal-10l: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-10l));
+    --teal-00l: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-00l));
+    --teal-00d: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-00d));
+    --teal-10d: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-10d));
+    --teal-20d: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-20d));
+    --teal-30d: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-30d));
+    --teal-40d: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-40d));
+    --teal-50d: hsl(var(--hue-teal), var(--saturation-teal), var(--lightness-50d));
+
+    /* root colors --> cyan */
+    --cyan-50l: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-50l));
+    --cyan-40l: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-40l));
+    --cyan-30l: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-30l));
+    --cyan-20l: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-20l));
+    --cyan-10l: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-10l));
+    --cyan-00l: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-00l));
+    --cyan-00d: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-00d));
+    --cyan-10d: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-10d));
+    --cyan-20d: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-20d));
+    --cyan-30d: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-30d));
+    --cyan-40d: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-40d));
+    --cyan-50d: hsl(var(--hue-cyan), var(--saturation-cyan), var(--lightness-50d));
+
+    /* root colors --> blue */
+    --blue-50l: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-50l));
+    --blue-40l: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-40l));
+    --blue-30l: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-30l));
+    --blue-20l: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-20l));
+    --blue-10l: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-10l));
+    --blue-00l: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-00l));
+    --blue-00d: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-00d));
+    --blue-10d: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-10d));
+    --blue-20d: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-20d));
+    --blue-30d: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-30d));
+    --blue-40d: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-40d));
+    --blue-50d: hsl(var(--hue-blue), var(--saturation-blue), var(--lightness-50d));
+
+    /* root colors --> purple */
+    --purple-50l: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-50l));
+    --purple-40l: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-40l));
+    --purple-30l: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-30l));
+    --purple-20l: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-20l));
+    --purple-10l: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-10l));
+    --purple-00l: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-00l));
+    --purple-00d: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-00d));
+    --purple-10d: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-10d));
+    --purple-20d: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-20d));
+    --purple-30d: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-30d));
+    --purple-40d: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-40d));
+    --purple-50d: hsl(var(--hue-purple), var(--saturation-purple), var(--lightness-50d));
+
+    /* root colors --> magnet */
+    --magnet-50l: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-50l));
+    --magnet-40l: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-40l));
+    --magnet-30l: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-30l));
+    --magnet-20l: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-20l));
+    --magnet-10l: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-10l));
+    --magnet-00l: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-00l));
+    --magnet-00d: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-00d));
+    --magnet-10d: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-10d));
+    --magnet-20d: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-20d));
+    --magnet-30d: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-30d));
+    --magnet-40d: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-40d));
+    --magnet-50d: hsl(var(--hue-magnet), var(--saturation-magnet), var(--lightness-50d));
+
+    /* root colors --> rose */
+    --rose-50l: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-50l));
+    --rose-40l: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-40l));
+    --rose-30l: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-30l));
+    --rose-20l: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-20l));
+    --rose-10l: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-10l));
+    --rose-00l: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-00l));
+    --rose-00d: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-00d));
+    --rose-10d: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-10d));
+    --rose-20d: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-20d));
+    --rose-30d: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-30d));
+    --rose-40d: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-40d));
+    --rose-50d: hsl(var(--hue-rose), var(--saturation-rose), var(--lightness-50d));
+
+    /* ---------------------------------------------------------------- */
+
+    /* identity colors --> accent colors */
+    --accent-50l: var(--neutral-50l);
+    --accent-40l: var(--neutral-30l);
+    --accent-30l: var(--neutral-10l);
+    --accent-20l: var(--neutral-10d);
+    --accent-10l: var(--neutral-30d);
+    --accent-00l: var(--neutral-50d);
+    --accent-00d: var(--neutral-50l);
+    --accent-10d: var(--neutral-30l);
+    --accent-20d: var(--neutral-10l);
+    --accent-30d: var(--neutral-10d);
+    --accent-40d: var(--neutral-30d);
+    --accent-50d: var(--neutral-50d);
+
+    /* identity colors --> primary colors */
+    --primary-50l: var(--neutral-50l);
+    --primary-40l: var(--neutral-40l);
+    --primary-30l: var(--neutral-30l);
+    --primary-20l: var(--neutral-20l);
+    --primary-10l: var(--neutral-10l);
+    --primary-00l: var(--neutral-00l);
+    --primary-00d: var(--neutral-00d);
+    --primary-10d: var(--neutral-10d);
+    --primary-20d: var(--neutral-20d);
+    --primary-30d: var(--neutral-30d);
+    --primary-40d: var(--neutral-40d);
+    --primary-50d: var(--neutral-50d);
+    /* the end of identity colors section */
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> background colors --> accent backgrounds */
+    --background-accent-50l: var(--accent-50l);
+    --background-accent-40l: var(--accent-40l);
+    --background-accent-30l: var(--accent-30l);
+    --background-accent-20l: var(--accent-20l);
+    --background-accent-10l: var(--accent-10l);
+    --background-accent-00l: var(--accent-00l);
+    --background-accent-00d: var(--accent-00d);
+    --background-accent-10d: var(--accent-10d);
+    --background-accent-20d: var(--accent-20d);
+    --background-accent-30d: var(--accent-30d);
+    --background-accent-40d: var(--accent-40d);
+    --background-accent-50d: var(--accent-50d);
+
+    /* basics colors --> background colors --> primary backgrounds */
+    --background-primary-50l: var(--primary-50l);
+    --background-primary-40l: var(--primary-40l);
+    --background-primary-30l: var(--primary-30l);
+    --background-primary-20l: var(--primary-20l);
+    --background-primary-10l: var(--primary-10l);
+    --background-primary-00l: var(--primary-00l);
+    --background-primary-00d: var(--primary-00d);
+    --background-primary-10d: var(--primary-10d);
+    --background-primary-20d: var(--primary-20d);
+    --background-primary-30d: var(--primary-30d);
+    --background-primary-40d: var(--primary-40d);
+    --background-primary-50d: var(--primary-50d);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> border colors --> accent borders */
+    --border-accent-50l: var(--accent-50l);
+    --border-accent-40l: var(--accent-40l);
+    --border-accent-30l: var(--accent-30l);
+    --border-accent-20l: var(--accent-20l);
+    --border-accent-10l: var(--accent-10l);
+    --border-accent-00l: var(--accent-00l);
+    --border-accent-00d: var(--accent-00d);
+    --border-accent-10d: var(--accent-10d);
+    --border-accent-20d: var(--accent-20d);
+    --border-accent-30d: var(--accent-30d);
+    --border-accent-40d: var(--accent-40d);
+    --border-accent-50d: var(--accent-50d);
+
+    /* basics colors --> border colors --> primary borders */
+    --border-primary-50l: var(--primary-50l);
+    --border-primary-40l: var(--primary-40l);
+    --border-primary-30l: var(--primary-30l);
+    --border-primary-20l: var(--primary-20l);
+    --border-primary-10l: var(--primary-10l);
+    --border-primary-00l: var(--primary-00l);
+    --border-primary-00d: var(--primary-00d);
+    --border-primary-10d: var(--primary-10d);
+    --border-primary-20d: var(--primary-20d);
+    --border-primary-30d: var(--primary-30d);
+    --border-primary-40d: var(--primary-40d);
+    --border-primary-50d: var(--primary-50d);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> text colors --> heading */
+    --heading-accent-l: var(--accent-40d);
+    --heading-accent-d: var(--accent-40l);
+    --heading-primary-l: var(--primary-40d);
+    --heading-primary-d: var(--primary-40l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> text colors --> subheading */
+    --subheading-accent-l: var(--accent-30d);
+    --subheading-accent-d: var(--accent-30l);
+    --subheading-primary-l: var(--primary-30d);
+    --subheading-primary-d: var(--primary-30l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> text colors --> body-1 */
+    --body-1-accent-l: var(--accent-30d);
+    --body-1-accent-d: var(--accent-30l);
+    --body-1-primary-l: var(--primary-30d);
+    --body-1-primary-d: var(--primary-30l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> text colors --> body-2 */
+    --body-2-accent-l: var(--accent-20d);
+    --body-2-accent-d: var(--accent-20l);
+    --body-2-primary-l: var(--primary-20d);
+    --body-2-primary-d: var(--primary-20l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> text colors --> body-3 */
+    --body-3-accent-l: var(--accent-10d);
+    --body-3-accent-d: var(--accent-10l);
+    --body-3-primary-l: var(--primary-10d);
+    --body-3-primary-d: var(--primary-10l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> text colors --> quote */
+    --quote-accent-l: var(--accent-30d);
+    --quote-accent-d: var(--accent-30l);
+    --quote-primary-l: var(--primary-30d);
+    --quote-primary-d: var(--primary-30l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> icon colors --> heading */
+    --icon-heading-accent-l: var(--heading-accent-l);
+    --icon-heading-accent-d: var(--heading-accent-d);
+    --icon-heading-primary-l: var(--heading-primary-l);
+    --icon-heading-primary-d: var(--heading-primary-l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> icon colors --> subheading */
+    --icon-subheading-accent-l: var(--subheading-accent-l);
+    --icon-subheading-accent-d: var(--subheading-accent-d);
+    --icon-subheading-primary-l: var(--subheading-primary-l);
+    --icon-subheading-primary-d: var(--subheading-primary-l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> icon colors --> body-1 */
+    --icon-body-1-accent-l: var(--body-1-accent-l);
+    --icon-body-1-accent-d: var(--body-1-accent-d);
+    --icon-body-1-primary-l: var(--body-1-primary-l);
+    --icon-body-1-primary-d: var(--body-1-primary-l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> icon colors --> body-2 */
+    --icon-body-2-accent-l: var(--body-2-accent-l);
+    --icon-body-2-accent-d: var(--body-2-accent-d);
+    --icon-body-2-primary-l: var(--body-2-primary-l);
+    --icon-body-2-primary-d: var(--body-2-primary-l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> icon colors --> body-3 */
+    --icon-body-3-accent-l: var(--body-3-accent-l);
+    --icon-body-3-accent-d: var(--body-3-accent-d);
+    --icon-body-3-primary-l: var(--body-3-primary-l);
+    --icon-body-3-primary-d: var(--body-3-primary-l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> icon colors --> quote */
+    --icon-quote-accent-l: var(--quote-accent-l);
+    --icon-quote-accent-d: var(--quote-accent-d);
+    --icon-quote-primary-l: var(--quote-primary-l);
+    --icon-quote-primary-d: var(--quote-primary-l);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> semantic colors --> error */
+    --error-50l: var(--red-50l);
+    --error-40l: var(--red-40l);
+    --error-30l: var(--red-30l);
+    --error-20l: var(--red-20l);
+    --error-10l: var(--red-10l);
+    --error-00l: var(--red-00l);
+    --error-00d: var(--red-00d);
+    --error-10d: var(--red-10d);
+    --error-20d: var(--red-20d);
+    --error-30d: var(--red-30d);
+    --error-40d: var(--red-40d);
+    --error-50d: var(--red-50d);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> semantic colors --> attention */
+    --attention-50l: var(--yellow-50l);
+    --attention-40l: var(--yellow-40l);
+    --attention-30l: var(--yellow-30l);
+    --attention-20l: var(--yellow-20l);
+    --attention-10l: var(--yellow-10l);
+    --attention-00l: var(--yellow-00l);
+    --attention-00d: var(--yellow-00d);
+    --attention-10d: var(--yellow-10d);
+    --attention-20d: var(--yellow-20d);
+    --attention-30d: var(--yellow-30d);
+    --attention-40d: var(--yellow-40d);
+    --attention-50d: var(--yellow-50d);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> semantic colors --> success */
+    --success-50l: var(--green-50l);
+    --success-40l: var(--green-40l);
+    --success-30l: var(--green-30l);
+    --success-20l: var(--green-20l);
+    --success-10l: var(--green-10l);
+    --success-00l: var(--green-00l);
+    --success-00d: var(--green-00d);
+    --success-10d: var(--green-10d);
+    --success-20d: var(--green-20d);
+    --success-30d: var(--green-30d);
+    --success-40d: var(--green-40d);
+    --success-50d: var(--green-50d);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> semantic colors --> accept */
+    --accept-50l: var(--blue-50l);
+    --accept-40l: var(--blue-40l);
+    --accept-30l: var(--blue-30l);
+    --accept-20l: var(--blue-20l);
+    --accept-10l: var(--blue-10l);
+    --accept-00l: var(--blue-00l);
+    --accept-00d: var(--blue-00d);
+    --accept-10d: var(--blue-10d);
+    --accept-20d: var(--blue-20d);
+    --accept-30d: var(--blue-30d);
+    --accept-40d: var(--blue-40d);
+    --accept-50d: var(--blue-50d);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> semantic colors --> check */
+    --check-50l: var(--purple-50l);
+    --check-40l: var(--purple-40l);
+    --check-30l: var(--purple-30l);
+    --check-20l: var(--purple-20l);
+    --check-10l: var(--purple-10l);
+    --check-00l: var(--purple-00l);
+    --check-00d: var(--purple-00d);
+    --check-10d: var(--purple-10d);
+    --check-20d: var(--purple-20d);
+    --check-30d: var(--purple-30d);
+    --check-40d: var(--purple-40d);
+    --check-50d: var(--purple-50d);
+
+    /* ---------------------------------------------------------------- */
+
+    /* basics colors --> semantic colors --> disable */
+    --disable-50l: var(--neutral-50l);
+    --disable-40l: var(--neutral-40l);
+    --disable-30l: var(--neutral-30l);
+    --disable-20l: var(--neutral-20l);
+    --disable-10l: var(--neutral-10l);
+    --disable-00l: var(--neutral-00l);
+    --disable-00d: var(--neutral-00d);
+    --disable-10d: var(--neutral-10d);
+    --disable-20d: var(--neutral-20d);
+    --disable-30d: var(--neutral-30d);
+    --disable-40d: var(--neutral-40d);
+    --disable-50d: var(--neutral-50d);
+
+    /* ---------------------------------------------------------------- */
+
+
+
+}

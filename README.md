@@ -1,16 +1,43 @@
-# React + Vite
+# The Sterling Collection | Fine Art Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-end, minimalist photography portfolio platform built with **React.js** and **Vite**. This project translates a deep UI/UX case study into a functional, performance-optimized web application.
 
-Currently, two official plugins are available:
+## 🏛 The Vision
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The Sterling Collection is designed for fine-art photographers who value **discipline, precision, and authority**. The interface acts as a silent gallery frame, ensuring that the photography remains the primary focus.
 
-## React Compiler
+## 🎨 Design System: aSurface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project implements the **aSurface** design system, a custom framework built to maintain visual consistency and professional rigor.
 
-## Expanding the ESLint configuration
+- **Typography:** Exclusively using **Oswald** for a bold, architectural feel.
+- **Color Palette:** A strictly monochromatic system avoiding pure black/white to reduce eye strain:
+  - `#fafafa` (Ghost White)
+  - `#050505` (Soft Black)
+- **Iconography:** Curated icons from **Google Fonts** for a clean, geometric look.
+- **Themes:** Full support for both **Light** and **Dark** modes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Tech Stack
+
+- **Frontend:** React.js (Functional Components, Hooks)
+- **Build Tool:** Vite (for lightning-fast development)
+- **Styling:** CSS Modules / Tailwind CSS (Optional: adapt based on your choice)
+- **Icons:** Google Fonts / React Icons
+
+## 🛠 Key Features
+
+- **Monochrome-First UI:** Tailored specifically for black and white photography.
+- **Responsive Design:** Seamless experience across mobile, tablet, and desktop.
+- **Official Tone:** Direct and formal copy for a professional brand voice.
+- **Pattern Integration:** Background textures derived from the core logo geometry.
+
+## 📂 Project Structure
+
+```text
+src/
+├── assets/          # Images, Pattern, and Global styles
+├── components/      # Reusable aSurface components (Buttons, Cards, Nav)
+├── context/         # Theme management (Light/Dark mode)
+├── views/           # Page layouts (Home, Gallery, Contact)
+└── App.js           # Root component
+```
