@@ -1,0 +1,215 @@
+ /*grid system for desktop size*/
+ @media (min-width: 993px) {
+     :root {
+         /* corner */
+         /* squared */
+         --radius-squared: 2px;
+
+         /* tiny */
+         --radius-tiny: 4px;
+
+         /* small */
+         --radius-small: 8px;
+
+         /* medium */
+         --radius-medium: 12px;
+
+         /* large */
+         --radius-large: 24px;
+
+         /* huge */
+         --radius-huge: 32px;
+
+         /* ------------------------------------------------------ */
+
+         /* border */
+         /* thin */
+         --border-thin: 1px;
+
+         /* medium */
+         --border-medium: 2px;
+
+         /* thick */
+         --border-thick: 4px;
+
+         /* ------------------------------------------------------ */
+
+         /* gap */
+         /* tiny */
+         --gap-tiny: 8px;
+
+         /* small */
+         --gap-small: 16px;
+
+         /* medium */
+         --gap-medium: 24px;
+
+         /* large */
+         --gap-large: 32px;
+
+         /* huge */
+         --gap-huge: 48px;
+
+         /* ------------------------------------------------------ */
+
+         /* padding */
+         /* tiny */
+         --padding-tiny: 8px;
+
+         /* small */
+         --padding-small: 16px;
+
+         /* medium */
+         --padding-medium: 24px;
+
+         /* large */
+         --padding-large: 32px;
+
+         /* huge */
+         --padding-huge: 48px;
+     }
+ }
+
+ /*grid system for tablet size*/
+ @media (max-width: 992px) {
+     :root {
+         /* corner */
+         /* squared */
+         --radius-squared: 2px;
+
+         /* tiny */
+         --radius-tiny: 4px;
+
+         /* small */
+         --radius-small: 8px;
+
+         /* medium */
+         --radius-medium: 12px;
+
+         /* large */
+         --radius-large: 24px;
+
+         /* huge */
+         --radius-huge: 32px;
+
+         /* ------------------------------------------------------ */
+
+         /* border */
+         /* thin */
+         --border-thin: 1px;
+
+         /* medium */
+         --border-medium: 2px;
+
+         /* thick */
+         --border-thick: 4px;
+
+         /* ------------------------------------------------------ */
+
+         /* gap */
+         /* tiny */
+         --gap-tiny: 4px;
+
+         /* small */
+         --gap-small: 8px;
+
+         /* medium */
+         --gap-medium: 16px;
+
+         /* large */
+         --gap-large: 24px;
+
+         /* huge */
+         --gap-huge: 40px;
+
+         /* ------------------------------------------------------ */
+
+         /* padding */
+         /* tiny */
+         --padding-tiny: 4px;
+
+         /* small */
+         --padding-small: 8px;
+
+         /* medium */
+         --padding-medium: 16px;
+
+         /* large */
+         --padding-large: 24px;
+
+         /* huge */
+         --padding-huge: 40px;
+     }
+ }
+
+ /*grid system for mobile size*/
+ @media (max-width: 576px) {
+     :root {
+         /* corner */
+         /* squared */
+         --radius-squared: 1px;
+
+         /* tiny */
+         --radius-tiny: 2px;
+
+         /* small */
+         --radius-small: 4px;
+
+         /* medium */
+         --radius-medium: 8px;
+
+         /* large */
+         --radius-large: 16px;
+
+         /* huge */
+         --radius-huge: 24px;
+
+         /* ------------------------------------------------------ */
+
+         /* border */
+         /* thin */
+         --border-thin: 1px;
+
+         /* medium */
+         --border-medium: 1px;
+
+         /* thick */
+         --border-thick: 2px;
+
+         /* ------------------------------------------------------ */
+
+         /* gap */
+         /* tiny */
+         --gap-tiny: 4px;
+
+         /* small */
+         --gap-small: 8px;
+
+         /* medium */
+         --gap-medium: 16px;
+
+         /* large */
+         --gap-large: 24px;
+
+         /* huge */
+         --gap-huge: 32px;
+
+         /* ------------------------------------------------------ */
+
+         /* padding */
+         /* tiny */
+         --padding-tiny: 4px;
+
+         /* small */
+         --padding-small: 8px;
+
+         /* medium */
+         --padding-medium: 16px;
+
+         /* large */
+         --padding-large: 24px;
+
+         /* huge */
+         --padding-huge: 32px;
+     }
+ }
