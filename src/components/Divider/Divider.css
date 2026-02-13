@@ -1,0 +1,24 @@
+/* import needed files */
+@import "../../styles/ColorSystem.css";
+@import "../../styles/SpacingSystem.css";
+
+.as-divider {
+    --color: var(--border-primary-30l);
+    --thickness: var(--border-thin);
+
+    background-color: var(--color);
+    flex-shrink: 0;
+    border: none;
+}
+
+/* horizontal state (default or when data-direction="h") */
+.as-divider[data-direction="h"] {
+    width: 100%;
+    height: var(--thickness);
+}
+
+/* vertical state (when data-direction="v") */
+.as-divider[data-direction="v"] {
+    width: var(--thickness);
+    height: 100%;
+}
