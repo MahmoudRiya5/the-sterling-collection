@@ -1,0 +1,153 @@
+/* import needed files */
+@import "../../styles/ColorSystem.css";
+@import "../../styles/SpacingSystem.css";
+@import "../../styles/TypographySystem.css";
+
+/* common style for primary, secondary and tertiary buttons */
+.as-primary-button,
+.as-secondary-button,
+.as-tertiary-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+  border: solid var(--border-medium);
+  border-radius: 2px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s ease-in-out;
+
+  .as-button-icon {
+    --as-icon-height: 20px;
+  }
+
+  .as-button-label {
+    height: var(--as-icon-height);
+  }
+}
+
+/* primary buttons style */
+.as-primary-button {
+  background: var(--accent-00l);
+  border: var(--accent-00l);
+
+  .as-button-icon {
+    color: var(--primary-50l);
+  }
+
+  .as-button-label {
+    color: var(--primary-50l);
+  }
+}
+
+.as-primary-button:hover {
+  background: var(--accent-30l);
+  border: var(--accent-00l);
+
+  .as-button-icon {
+    color: var(--accent-50d);
+  }
+
+  .as-button-label {
+    color: var(--accent-50d);
+  }
+}
+
+.as-primary-button:active {
+  background: var(--accent-00l);
+  border: var(--accent-00l);
+
+  .as-button-icon {
+    color: var(--accent-50d);
+  }
+
+  .as-button-label {
+    color: var(--accent-50d);
+  }
+}
+
+/* secondary buttons style */
+.as-secondary-button {
+  background: none;
+  border: var(--accent-30d);
+
+  .as-button-icon {
+    color: var(--accent-30d);
+  }
+
+  .as-button-label {
+    color: var(--accent-30d);
+  }
+}
+
+.as-secondary-button:hover {
+  background: none;
+  border: var(--accent-40d);
+
+  .as-button-icon {
+    color: var(--accent-40d);
+  }
+
+  .as-button-label {
+    color: var(--accent-40d);
+  }
+}
+
+.as-secondary-button:active {
+  background: none;
+  border: var(--accent-00l);
+
+  .as-button-icon {
+    color: var(--accent-00l);
+  }
+
+  .as-button-label {
+    color: var(--accent-00l);
+  }
+}
+
+/* tertiary buttons style */
+.as-tertiary-button {
+  background: none;
+  border: none;
+
+  .as-button-icon {
+    color: var(--accent-30d);
+  }
+
+  .as-button-label {
+    color: var(--accent-30d);
+  }
+}
+
+.as-tertiary-button:hover {
+  background: var(--accent-30l);
+  border: var(--accent-30l);
+
+  .as-button-icon {
+    color: var(--accent-40d);
+  }
+
+  .as-button-label {
+    color: var(--accent-40d);
+  }
+}
+
+.as-tertiary-button:active {
+  background: var(--accent-50l);
+  border: var(--accent-50l);
+
+  .as-button-icon {
+    color: var(--primary-00l);
+  }
+
+  .as-button-label {
+    color: var(--primary-00l);
+  }
+}

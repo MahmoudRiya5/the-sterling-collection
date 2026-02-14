@@ -1,49 +1,37 @@
-import React, { forwardRef } from "react";
-import PropTypes from "prop-types";
+/* import needed files */
+import React from "react";
 import "./Button.css";
 
-const PrimaryButton = forwardRef(
-  (
-    {
-      icon,
-      children,
-      className = "",
-      type = "button", // Default to 'button' to prevent accidental form submissions
-      ...props
-    },
-    ref,
-  ) => {
-    // Merge your base class with any custom classes passed in
-    const classes = `as-primary-button ${className}`.trim();
+/* intiliaze Button component with iys props */
+const Button = ({
+  buttonLabel,
+  leftIconLink,
+  rightIconLink,
+  variant = "primary", // default to 'primary' if no variant is chosen
+}) => {
+  // define list of classes here
+  const styleOptions = {
+    primary: "as-primary-button",
+    secondary: "as-secondary-button",
+    tertiary: "as-tertiary-button",
+  };
 
-    return (
-      <button
-        ref={ref}
-        type={type}
-        className={classes}
-        {...props} // Spreads onClick, disabled, aria-labels, etc. automatically
-      >
-        {/* Icon Wrapper: Only renders if an icon is passed */}
-        {icon && (
-          <span className="as-btn-icon" aria-hidden="true">
-            {icon}
-          </span>
-        )}
+  // select the class based on the 'variant' prop
+  // If the variant doesn't exist, fallback to primary
+  const selectedClass = styleOptions[variant] || styleOptions.primary;
 
-        {/* Label Wrapper */}
-        <span className="as-btn-label">{children}</span>
-      </button>
-    );
-  },
-);
+  return (
+    <button className={selectedClass}>
+      {/* only render the left icon if leftIconLink exists */}
+      {leftIconLink && <i className="as-button-icon">{leftIconLink}</i>}
 
-PrimaryButton.displayName = "PrimaryButton";
+      {/* only render the label icon if buttonLabel exists */}
+      {buttonLabel && <span className="as-button-label">{buttonLabel}</span>}
 
-PrimaryButton.propTypes = {
-  icon: PropTypes.node,
-  children: PropTypes.node.isRequired,
-  className: PropTypes.string,
-  type: PropTypes.oneOf(["button", "submit", "reset"]),
+      {/* only render the right icon if rightIconLink exists */}
+      {rightIconLink && <i className="as-button-icon">{rightIconLink}</i>}
+    </button>
+  );
 };
 
-export default PrimaryButton;
+export default Button;
